@@ -7,8 +7,8 @@ Node JS - https://nodejs.org/en/download/
 ### Run:
 
 ```
-npx create-react-app my-app
-cd my-app
+npx create-react-app tetris
+cd tetris
 npm start
 ```
 
