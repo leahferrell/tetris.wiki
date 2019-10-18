@@ -23,7 +23,7 @@ cd src/ && mkdir actions components containers reducers store
 This should result in:
 
 ```
-my-app
+tetris
 ├── README.md
 ├── node_modules
 ├── package.json
