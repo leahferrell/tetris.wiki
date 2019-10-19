@@ -125,4 +125,4 @@ render(<Root />, document.getElementById('root'));
 
 ## Run the App
 
-Now, you can start your application with `npm start`, and you should see a page that says `TESTING...`
+Now, you can start your application with `npm start`, navigate to [localhost:8080](http://localhost:3000/) and you should see a page that says `TESTING...`
