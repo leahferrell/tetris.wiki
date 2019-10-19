@@ -126,3 +126,7 @@ render(<Root />, document.getElementById('root'));
 ## Run the App
 
 Now, you can start your application with `npm start`, navigate to [localhost:3000](http://localhost:3000/) and you should see a page that says `TESTING...`
+
+## Check your work
+
+Compare your project with tag [v0.0.1](https://github.com/leahthecatlady/tetris/tree/v0.0.1)
