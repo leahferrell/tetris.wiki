@@ -17,7 +17,7 @@ See [create-react-app documentation](https://reactjs.org/docs/create-a-new-react
 ## Directory Setup
 
 ```
-cd src/ && mkdir actions components containers reducers store
+cd src/ && mkdir actions components containers reducers root store
 ```
 
 This should result in:
@@ -37,6 +37,7 @@ tetris
     ├── components
     ├── containers
     ├── reducers
+    ├── root
     ├── store
     ├── App.css
     ├── App.js
