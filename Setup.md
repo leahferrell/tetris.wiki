@@ -16,9 +16,13 @@ See [create-react-app documentation](https://reactjs.org/docs/create-a-new-react
 
 ## Directory Setup
 
+Create the following directories:
+
 ```
 cd src/ && mkdir actions components containers reducers root store
 ```
+
+In addition, remove the files: `App.css`, `App.js`, `App.test.js`, `logo.svg`, `serviceWorker.js`
 
 This should result in:
 
@@ -39,11 +43,6 @@ tetris
     ├── reducers
     ├── root
     ├── store
-    ├── App.css
-    ├── App.js
-    ├── App.test.js
     ├── index.css
-    ├── index.js
-    ├── logo.svg
-    └── serviceWorker.js
+    └── index.js
 ```
